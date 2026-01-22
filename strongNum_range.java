@@ -1,0 +1,24 @@
+import java.util.Scanner;
+class strongNum_range{
+    public static void main(String[] args) {
+        System.out.println("Enter a num:");
+        Scanner s=new Scanner(System.in);
+        int n=s.nextInt();
+        for(int i=1;i<=n;i++){
+            int sum=0;
+            int m=i;
+            while(m>0){
+                int d=m%10;
+                int prod=1;
+                for(int j=1;j<=d;j++){
+                    prod*=j;
+                }
+                sum+=prod;
+                m/=10;
+            }
+            if(sum==i){
+                System.out.println(i);
+            }
+        }
+    }
+}
